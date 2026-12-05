@@ -2,6 +2,18 @@
   "note": "Curated site changelog. Newest month first, newest entry first. Appended by the weekly ai-site-update skill (Step 6) — one entry per applied sweep. Entries are editorial summaries of merged PRs, not raw commits.",
   "months": [
     {
+      "id": "2026-12",
+      "label": "December 2026",
+      "entries": [
+        {
+          "date": "2026-12-05",
+          "title": "Weekly sweep v43 — one-value tool lists and Claude Design's standalone app retiring",
+          "detail": "The tool-surface row says a tool list goes in one value and an unchecked action now fails an unattended run, Card 04, Step 06 and the Claude Design row say the standalone app retires on Dec 14 and drop its separate-limit claim, and the /code-review, long-session, eval and Notification rows gain local REVIEW.md, the 400K auto-compact window, claude-api harness-audit and the Interrupt hook.",
+          "prs": []
+        }
+      ]
+    },
+    {
       "id": "2026-11",
       "label": "November 2026",
       "entries": [
