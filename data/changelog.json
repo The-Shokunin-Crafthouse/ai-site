@@ -6,10 +6,16 @@
       "label": "December 2026",
       "entries": [
         {
+          "date": "2026-12-12",
+          "title": "Weekly sweep v44: auto mode stops trusting the sandbox key, and what old harness habits cost",
+          "detail": "The tool-surface row says auto mode now checks sandboxed Bash itself and accept-edits runs need a rule for every mv, the tune-instructions and /doctor prompt-audit rows carry Anthropic's measured cost of re-check rituals, per-call reviewers and forced delegation, and the reach, long-session, Agent View rows and Card 03 gain the saved-login block, the hook window-size field, the Remote Control prompt and Anthropic's one-owner result.",
+          "prs": []
+        },
+        {
           "date": "2026-12-05",
           "title": "Weekly sweep v43 — one-value tool lists and Claude Design's standalone app retiring",
           "detail": "The tool-surface row says a tool list goes in one value and an unchecked action now fails an unattended run, Card 04, Step 06 and the Claude Design row say the standalone app retires on Dec 14 and drop its separate-limit claim, and the /code-review, long-session, eval and Notification rows gain local REVIEW.md, the 400K auto-compact window, claude-api harness-audit and the Interrupt hook.",
-          "prs": []
+          "prs": [106]
         }
       ]
     },
