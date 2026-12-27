@@ -6,6 +6,12 @@
       "label": "December 2026",
       "entries": [
         {
+          "date": "2026-12-26",
+          "title": "Weekly sweep v46: the 5.6 models, and Claude Design on the shared limits",
+          "detail": "The budget row names Sonnet 5.6 and Opus 5.6 and says a saved effort level does not carry over, Card 04, Step 06 and the Claude Design row drop an unsourced model name and say the standalone app closed on Dec 14, Card 04 adds that Design counts toward the same usage limits as the rest of Claude, the tune-instructions, prompt-audit and /goal rows gain a testing cap, two new checks and the limit message, the Figma rows gain prototypes through the MCP, and Step 10 gains Scale's 93.1% versus 53.6% figures for why I still review the preview myself.",
+          "prs": []
+        },
+        {
           "date": "2026-12-19",
           "title": "Weekly sweep v45: one-parameter MCP deny rules, and what a Project thread leaves behind",
           "detail": "The tool-inputs row says a settings rule can now refuse one parameter of an MCP tool, the tool-surface row covers allow rules that no longer reach through xargs, the /code-review row drops the Important label and adds hidden minor findings, --stack and /eval-builder, Step 09 and the Agent View row say when auto mode stops to ask and that a cloud Project thread skips the repo's deny rules and hooks, and the Artifacts, eval and workspace rows gain living artifacts with their plans, a 58% to 77% rerun spread and NN/g's UX.md idea.",
