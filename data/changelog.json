@@ -6,10 +6,22 @@
       "label": "December 2026",
       "entries": [
         {
+          "date": "2026-12-19",
+          "title": "Weekly sweep v45: one-parameter MCP deny rules, and what a Project thread leaves behind",
+          "detail": "The tool-inputs row says a settings rule can now refuse one parameter of an MCP tool, the tool-surface row covers allow rules that no longer reach through xargs, the /code-review row drops the Important label and adds hidden minor findings, --stack and /eval-builder, Step 09 and the Agent View row say when auto mode stops to ask and that a cloud Project thread skips the repo's deny rules and hooks, and the Artifacts, eval and workspace rows gain living artifacts with their plans, a 58% to 77% rerun spread and NN/g's UX.md idea.",
+          "prs": [107]
+        },
+        {
+          "date": "2026-12-12",
+          "title": "Weekly sweep v44: auto mode stops trusting the sandbox key, and what old harness habits cost",
+          "detail": "The tool-surface row says auto mode now checks sandboxed Bash itself and accept-edits runs need a rule for every mv, the tune-instructions and /doctor prompt-audit rows carry Anthropic's measured cost of re-check rituals, per-call reviewers and forced delegation, and the reach, long-session, Agent View rows and Card 03 gain the saved-login block, the hook window-size field, the Remote Control prompt and Anthropic's one-owner result.",
+          "prs": [107]
+        },
+        {
           "date": "2026-12-05",
           "title": "Weekly sweep v43 — one-value tool lists and Claude Design's standalone app retiring",
           "detail": "The tool-surface row says a tool list goes in one value and an unchecked action now fails an unattended run, Card 04, Step 06 and the Claude Design row say the standalone app retires on Dec 14 and drop its separate-limit claim, and the /code-review, long-session, eval and Notification rows gain local REVIEW.md, the 400K auto-compact window, claude-api harness-audit and the Interrupt hook.",
-          "prs": []
+          "prs": [106]
         }
       ]
     },
