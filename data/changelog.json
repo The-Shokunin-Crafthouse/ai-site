@@ -2,6 +2,18 @@
   "note": "Curated site changelog. Newest month first, newest entry first. Appended by the weekly ai-site-update skill (Step 6) — one entry per applied sweep. Entries are editorial summaries of merged PRs, not raw commits.",
   "months": [
     {
+      "id": "2027-01",
+      "label": "January 2027",
+      "entries": [
+        {
+          "date": "2027-01-02",
+          "title": "Weekly sweep v47: what a compaction costs afterwards",
+          "detail": "The long-session row adds Drew Breunig's figures for how much Opus 5.6 reads back from files after a compaction, the tune-instructions row says a tool's own error message can replace a cut instruction, the Mid-size hiring tab cites NN/g on AI compressing the design process without removing it, and the footer year is 2027.",
+          "prs": []
+        }
+      ]
+    },
+    {
       "id": "2026-12",
       "label": "December 2026",
       "entries": [
@@ -9,7 +21,7 @@
           "date": "2026-12-26",
           "title": "Weekly sweep v46: the 5.6 models, and Claude Design on the shared limits",
           "detail": "The budget row names Sonnet 5.6 and Opus 5.6 and says a saved effort level does not carry over, Card 04, Step 06 and the Claude Design row drop an unsourced model name and say the standalone app closed on Dec 14, Card 04 adds that Design counts toward the same usage limits as the rest of Claude, the tune-instructions, prompt-audit and /goal rows gain a testing cap, two new checks and the limit message, the Figma rows gain prototypes through the MCP, and Step 10 gains Scale's 93.1% versus 53.6% figures for why I still review the preview myself.",
-          "prs": []
+          "prs": [110]
         },
         {
           "date": "2026-12-19",
